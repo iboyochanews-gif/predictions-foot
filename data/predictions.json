@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T06:47:23Z",
-    "next_update_at": "2026-11-28T12:46:18Z",
+    "generated_at": "2026-11-28T19:40:27Z",
+    "next_update_at": "2026-11-29T01:39:22Z",
     "training": {
       "n_matches": 4052,
       "date_range": "2024-08-15 → 2026-11-23",
@@ -20,338 +20,8 @@
     {
       "date": "2026-11-28",
       "is_today": true,
-      "fixtures_count": 19,
+      "fixtures_count": 13,
       "fixtures": [
-        {
-          "home": "Leeds",
-          "away": "Coventry",
-          "league": "E0",
-          "league_name": "Premier League",
-          "kickoff": "2026-11-28T15:00:00Z",
-          "xg": [
-            2.26,
-            0.88
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8224,
-            "fair_odds": 1.22
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.8224,
-              "fair_odds": 1.22
-            },
-            {
-              "market": "1X",
-              "selection": "Leeds ou nul",
-              "probability": 0.8207,
-              "fair_odds": 1.22
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.8048,
-              "fair_odds": 1.24
-            },
-            {
-              "market": "1",
-              "selection": "Victoire Leeds",
-              "probability": 0.6254,
-              "fair_odds": 1.6
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.6065,
-              "fair_odds": 1.65
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.5257,
-              "fair_odds": 1.9
-            }
-          ]
-        },
-        {
-          "home": "Man United",
-          "away": "Brentford",
-          "league": "E0",
-          "league_name": "Premier League",
-          "kickoff": "2026-11-28T15:00:00Z",
-          "xg": [
-            1.44,
-            1.96
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.856,
-            "fair_odds": 1.17
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.856,
-              "fair_odds": 1.17
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7509,
-              "fair_odds": 1.33
-            },
-            {
-              "market": "X2",
-              "selection": "Brentford ou nul",
-              "probability": 0.6844,
-              "fair_odds": 1.46
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.6612,
-              "fair_odds": 1.51
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.6587,
-              "fair_odds": 1.52
-            },
-            {
-              "market": "1X",
-              "selection": "Man United ou nul",
-              "probability": 0.5647,
-              "fair_odds": 1.77
-            }
-          ]
-        },
-        {
-          "home": "Ipswich",
-          "away": "Aston Villa",
-          "league": "E0",
-          "league_name": "Premier League",
-          "kickoff": "2026-11-28T17:30:00Z",
-          "xg": [
-            1.7,
-            2.07
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8918,
-            "fair_odds": 1.12
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.8918,
-              "fair_odds": 1.12
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7877,
-              "fair_odds": 1.27
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.7257,
-              "fair_odds": 1.38
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.7156,
-              "fair_odds": 1.4
-            },
-            {
-              "market": "X2",
-              "selection": "Aston Villa ou nul",
-              "probability": 0.6949,
-              "fair_odds": 1.44
-            },
-            {
-              "market": "1X",
-              "selection": "Ipswich ou nul",
-              "probability": 0.5174,
-              "fair_odds": 1.93
-            }
-          ]
-        },
-        {
-          "home": "Betis",
-          "away": "Vallecano",
-          "league": "SP1",
-          "league_name": "La Liga",
-          "kickoff": "2026-11-28T13:00:00Z",
-          "xg": [
-            1.89,
-            0.9
-          ],
-          "best_pick": {
-            "market": "1X",
-            "selection": "Betis ou nul",
-            "probability": 0.8013,
-            "fair_odds": 1.25
-          },
-          "top_markets": [
-            {
-              "market": "1X",
-              "selection": "Betis ou nul",
-              "probability": 0.8013,
-              "fair_odds": 1.25
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7942,
-              "fair_odds": 1.26
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7706,
-              "fair_odds": 1.3
-            },
-            {
-              "market": "1",
-              "selection": "Victoire Betis",
-              "probability": 0.5954,
-              "fair_odds": 1.68
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.5293,
-              "fair_odds": 1.89
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.5072,
-              "fair_odds": 1.97
-            }
-          ]
-        },
-        {
-          "home": "Malaga",
-          "away": "Ath Bilbao",
-          "league": "SP1",
-          "league_name": "La Liga",
-          "kickoff": "2026-11-28T15:15:00Z",
-          "xg": [
-            0.69,
-            1.41
-          ],
-          "best_pick": {
-            "market": "X2",
-            "selection": "Ath Bilbao ou nul",
-            "probability": 0.7547,
-            "fair_odds": 1.33
-          },
-          "top_markets": [
-            {
-              "market": "X2",
-              "selection": "Ath Bilbao ou nul",
-              "probability": 0.7547,
-              "fair_odds": 1.33
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7166,
-              "fair_odds": 1.4
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.6495,
-              "fair_odds": 1.54
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.6235,
-              "fair_odds": 1.6
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.6213,
-              "fair_odds": 1.61
-            },
-            {
-              "market": "1X",
-              "selection": "Malaga ou nul",
-              "probability": 0.5287,
-              "fair_odds": 1.89
-            }
-          ]
-        },
-        {
-          "home": "Elche",
-          "away": "Ath Madrid",
-          "league": "SP1",
-          "league_name": "La Liga",
-          "kickoff": "2026-11-28T17:30:00Z",
-          "xg": [
-            0.91,
-            1.69
-          ],
-          "best_pick": {
-            "market": "X2",
-            "selection": "Ath Madrid ou nul",
-            "probability": 0.7633,
-            "fair_odds": 1.31
-          },
-          "top_markets": [
-            {
-              "market": "X2",
-              "selection": "Ath Madrid ou nul",
-              "probability": 0.7633,
-              "fair_odds": 1.31
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7619,
-              "fair_odds": 1.31
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7354,
-              "fair_odds": 1.36
-            },
-            {
-              "market": "2",
-              "selection": "Victoire Ath Madrid",
-              "probability": 0.5252,
-              "fair_odds": 1.9
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.5185,
-              "fair_odds": 1.93
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.5101,
-              "fair_odds": 1.96
-            }
-          ]
-        },
         {
           "home": "Real Madrid",
           "away": "Alaves",
@@ -1070,8 +740,8 @@
       ],
       "combo": {
         "available": true,
-        "joint_probability": 0.7065,
-        "fair_combined_odds": 1.41,
+        "joint_probability": 0.6961,
+        "fair_combined_odds": 1.44,
         "picks": [
           {
             "match": "Paderborn vs Schalke 04",
@@ -1101,13 +771,13 @@
             "xg": "2.74 – 0.67"
           },
           {
-            "match": "Ipswich vs Aston Villa",
-            "league_name": "Premier League",
+            "match": "Stuttgart vs Ein Frankfurt",
+            "league_name": "Bundesliga",
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8918,
-            "fair_odds": 1.12,
-            "xg": "1.70 – 2.07"
+            "probability": 0.8787,
+            "fair_odds": 1.14,
+            "xg": "2.40 – 1.23"
           }
         ]
       }
