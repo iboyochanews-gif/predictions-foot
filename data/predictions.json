@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T20:27:56Z",
-    "next_update_at": "2026-12-05T02:26:45Z",
+    "generated_at": "2026-12-05T06:34:00Z",
+    "next_update_at": "2026-12-05T12:32:55Z",
     "training": {
       "n_matches": 4112,
       "date_range": "2024-08-15 → 2026-12-03",
@@ -18,129 +18,8 @@
   },
   "days": [
     {
-      "date": "2026-12-04",
-      "is_today": true,
-      "fixtures_count": 2,
-      "fixtures": [
-        {
-          "home": "Bologna",
-          "away": "Roma",
-          "league": "I1",
-          "league_name": "Serie A",
-          "kickoff": "2026-12-04T19:45:00Z",
-          "xg": [
-            0.97,
-            1.94
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.7921,
-            "fair_odds": 1.26
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7921,
-              "fair_odds": 1.26
-            },
-            {
-              "market": "X2",
-              "selection": "Roma ou nul",
-              "probability": 0.7773,
-              "fair_odds": 1.29
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7665,
-              "fair_odds": 1.3
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.5562,
-              "fair_odds": 1.8
-            },
-            {
-              "market": "2",
-              "selection": "Victoire Roma",
-              "probability": 0.5438,
-              "fair_odds": 1.84
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.5371,
-              "fair_odds": 1.86
-            }
-          ]
-        },
-        {
-          "home": "Bayern Munich",
-          "away": "Paderborn",
-          "league": "D1",
-          "league_name": "Bundesliga",
-          "kickoff": "2026-12-04T19:30:00Z",
-          "xg": [
-            3.26,
-            0.96
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.9251,
-            "fair_odds": 1.08
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.9251,
-              "fair_odds": 1.08
-            },
-            {
-              "market": "1X",
-              "selection": "Bayern Munich ou nul",
-              "probability": 0.8887,
-              "fair_odds": 1.13
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.8671,
-              "fair_odds": 1.15
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.7909,
-              "fair_odds": 1.26
-            },
-            {
-              "market": "1",
-              "selection": "Victoire Bayern Munich",
-              "probability": 0.7558,
-              "fair_odds": 1.32
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.5946,
-              "fair_odds": 1.68
-            }
-          ]
-        }
-      ],
-      "combo": {
-        "available": false,
-        "reason": "Pas assez de sélections au-dessus de 65% de confiance (2 disponibles, 4 requises)."
-      }
-    },
-    {
       "date": "2026-12-05",
-      "is_today": false,
+      "is_today": true,
       "fixtures_count": 22,
       "fixtures": [
         {
