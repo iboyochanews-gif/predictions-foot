@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T06:20:11Z",
-    "next_update_at": "2026-12-06T12:19:08Z",
+    "generated_at": "2026-12-06T19:59:57Z",
+    "next_update_at": "2026-12-07T01:58:55Z",
     "training": {
       "n_matches": 4112,
       "date_range": "2024-08-15 → 2026-12-03",
@@ -12,7 +12,7 @@
       "min_confidence": 0.65,
       "combo_size": 4,
       "dixon_coles_home_adv": 0.242,
-      "dixon_coles_rho": -0.052
+      "dixon_coles_rho": -0.051
     },
     "status": "ok"
   },
@@ -20,338 +20,8 @@
     {
       "date": "2026-12-06",
       "is_today": true,
-      "fixtures_count": 16,
+      "fixtures_count": 1,
       "fixtures": [
-        {
-          "home": "Newcastle",
-          "away": "Sunderland",
-          "league": "E0",
-          "league_name": "Premier League",
-          "kickoff": "2026-12-06T14:00:00Z",
-          "xg": [
-            1.6,
-            0.79
-          ],
-          "best_pick": {
-            "market": "1X",
-            "selection": "Newcastle ou nul",
-            "probability": 0.7939,
-            "fair_odds": 1.26
-          },
-          "top_markets": [
-            {
-              "market": "1X",
-              "selection": "Newcastle ou nul",
-              "probability": 0.7939,
-              "fair_odds": 1.26
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.762,
-              "fair_odds": 1.31
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.697,
-              "fair_odds": 1.43
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.5704,
-              "fair_odds": 1.75
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.5565,
-              "fair_odds": 1.8
-            },
-            {
-              "market": "1",
-              "selection": "Victoire Newcastle",
-              "probability": 0.5559,
-              "fair_odds": 1.8
-            }
-          ]
-        },
-        {
-          "home": "Everton",
-          "away": "Fulham",
-          "league": "E0",
-          "league_name": "Premier League",
-          "kickoff": "2026-12-06T14:00:00Z",
-          "xg": [
-            1.05,
-            0.86
-          ],
-          "best_pick": {
-            "market": "1X",
-            "selection": "Everton ou nul",
-            "probability": 0.7113,
-            "fair_odds": 1.41
-          },
-          "top_markets": [
-            {
-              "market": "1X",
-              "selection": "Everton ou nul",
-              "probability": 0.7113,
-              "fair_odds": 1.41
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.7021,
-              "fair_odds": 1.42
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.6982,
-              "fair_odds": 1.43
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.6189,
-              "fair_odds": 1.62
-            },
-            {
-              "market": "X2",
-              "selection": "Fulham ou nul",
-              "probability": 0.5905,
-              "fair_odds": 1.69
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.5749,
-              "fair_odds": 1.74
-            }
-          ]
-        },
-        {
-          "home": "Tottenham",
-          "away": "Arsenal",
-          "league": "E0",
-          "league_name": "Premier League",
-          "kickoff": "2026-12-06T16:30:00Z",
-          "xg": [
-            0.68,
-            1.23
-          ],
-          "best_pick": {
-            "market": "X2",
-            "selection": "Arsenal ou nul",
-            "probability": 0.7536,
-            "fair_odds": 1.33
-          },
-          "top_markets": [
-            {
-              "market": "X2",
-              "selection": "Arsenal ou nul",
-              "probability": 0.7536,
-              "fair_odds": 1.33
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7418,
-              "fair_odds": 1.35
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.7011,
-              "fair_odds": 1.43
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.6438,
-              "fair_odds": 1.55
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.5754,
-              "fair_odds": 1.74
-            },
-            {
-              "market": "1X",
-              "selection": "Tottenham ou nul",
-              "probability": 0.5046,
-              "fair_odds": 1.98
-            }
-          ]
-        },
-        {
-          "home": "Osasuna",
-          "away": "Elche",
-          "league": "SP1",
-          "league_name": "La Liga",
-          "kickoff": "2026-12-06T13:00:00Z",
-          "xg": [
-            1.29,
-            1.35
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.7472,
-            "fair_odds": 1.34
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7472,
-              "fair_odds": 1.34
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7265,
-              "fair_odds": 1.38
-            },
-            {
-              "market": "1X",
-              "selection": "Osasuna ou nul",
-              "probability": 0.6512,
-              "fair_odds": 1.54
-            },
-            {
-              "market": "X2",
-              "selection": "Elche ou nul",
-              "probability": 0.6222,
-              "fair_odds": 1.61
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.5438,
-              "fair_odds": 1.84
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.5077,
-              "fair_odds": 1.97
-            }
-          ]
-        },
-        {
-          "home": "Ath Bilbao",
-          "away": "Real Madrid",
-          "league": "SP1",
-          "league_name": "La Liga",
-          "kickoff": "2026-12-06T15:15:00Z",
-          "xg": [
-            0.91,
-            2.0
-          ],
-          "best_pick": {
-            "market": "12",
-            "selection": "Pas de nul",
-            "probability": 0.7939,
-            "fair_odds": 1.26
-          },
-          "top_markets": [
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7939,
-              "fair_odds": 1.26
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7911,
-              "fair_odds": 1.26
-            },
-            {
-              "market": "X2",
-              "selection": "Real Madrid ou nul",
-              "probability": 0.7898,
-              "fair_odds": 1.27
-            },
-            {
-              "market": "2",
-              "selection": "Victoire Real Madrid",
-              "probability": 0.5837,
-              "fair_odds": 1.71
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.5548,
-              "fair_odds": 1.8
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.5208,
-              "fair_odds": 1.92
-            }
-          ]
-        },
-        {
-          "home": "Getafe",
-          "away": "Valencia",
-          "league": "SP1",
-          "league_name": "La Liga",
-          "kickoff": "2026-12-06T17:30:00Z",
-          "xg": [
-            0.69,
-            0.74
-          ],
-          "best_pick": {
-            "market": "-2.5",
-            "selection": "Moins de 3 buts",
-            "probability": 0.825,
-            "fair_odds": 1.21
-          },
-          "top_markets": [
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.825,
-              "fair_odds": 1.21
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.7318,
-              "fair_odds": 1.37
-            },
-            {
-              "market": "1X",
-              "selection": "Getafe ou nul",
-              "probability": 0.6776,
-              "fair_odds": 1.48
-            },
-            {
-              "market": "X2",
-              "selection": "Valencia ou nul",
-              "probability": 0.669,
-              "fair_odds": 1.49
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.6534,
-              "fair_odds": 1.53
-            },
-            {
-              "market": "-1.5",
-              "selection": "Moins de 2 buts",
-              "probability": 0.5735,
-              "fair_odds": 1.74
-            }
-          ]
-        },
         {
           "home": "Ath Madrid",
           "away": "Betis",
@@ -365,26 +35,26 @@
           "best_pick": {
             "market": "1X",
             "selection": "Ath Madrid ou nul",
-            "probability": 0.7941,
+            "probability": 0.794,
             "fair_odds": 1.26
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Ath Madrid ou nul",
-              "probability": 0.7941,
+              "probability": 0.794,
               "fair_odds": 1.26
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7742,
+              "probability": 0.7743,
               "fair_odds": 1.29
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7616,
+              "probability": 0.7622,
               "fair_odds": 1.31
             },
             {
@@ -396,555 +66,21 @@
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.5129,
+              "probability": 0.5137,
               "fair_odds": 1.95
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5023,
+              "probability": 0.5016,
               "fair_odds": 1.99
-            }
-          ]
-        },
-        {
-          "home": "Genoa",
-          "away": "Torino",
-          "league": "I1",
-          "league_name": "Serie A",
-          "kickoff": "2026-12-06T11:30:00Z",
-          "xg": [
-            1.3,
-            0.99
-          ],
-          "best_pick": {
-            "market": "1X",
-            "selection": "Genoa ou nul",
-            "probability": 0.7281,
-            "fair_odds": 1.37
-          },
-          "top_markets": [
-            {
-              "market": "1X",
-              "selection": "Genoa ou nul",
-              "probability": 0.7281,
-              "fair_odds": 1.37
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.726,
-              "fair_odds": 1.38
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.673,
-              "fair_odds": 1.49
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.5993,
-              "fair_odds": 1.67
-            },
-            {
-              "market": "X2",
-              "selection": "Torino ou nul",
-              "probability": 0.546,
-              "fair_odds": 1.83
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.5365,
-              "fair_odds": 1.86
-            }
-          ]
-        },
-        {
-          "home": "Lazio",
-          "away": "Atalanta",
-          "league": "I1",
-          "league_name": "Serie A",
-          "kickoff": "2026-12-06T14:00:00Z",
-          "xg": [
-            2.3,
-            1.06
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8523,
-            "fair_odds": 1.17
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.8523,
-              "fair_odds": 1.17
-            },
-            {
-              "market": "1X",
-              "selection": "Lazio ou nul",
-              "probability": 0.8114,
-              "fair_odds": 1.23
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.8013,
-              "fair_odds": 1.25
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.6513,
-              "fair_odds": 1.54
-            },
-            {
-              "market": "1",
-              "selection": "Victoire Lazio",
-              "probability": 0.6127,
-              "fair_odds": 1.63
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.5915,
-              "fair_odds": 1.69
-            }
-          ]
-        },
-        {
-          "home": "Juventus",
-          "away": "Udinese",
-          "league": "I1",
-          "league_name": "Serie A",
-          "kickoff": "2026-12-06T17:00:00Z",
-          "xg": [
-            2.01,
-            0.79
-          ],
-          "best_pick": {
-            "market": "1X",
-            "selection": "Juventus ou nul",
-            "probability": 0.8347,
-            "fair_odds": 1.2
-          },
-          "top_markets": [
-            {
-              "market": "1X",
-              "selection": "Juventus ou nul",
-              "probability": 0.8347,
-              "fair_odds": 1.2
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.8112,
-              "fair_odds": 1.23
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7747,
-              "fair_odds": 1.29
-            },
-            {
-              "market": "1",
-              "selection": "Victoire Juventus",
-              "probability": 0.6459,
-              "fair_odds": 1.55
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.5317,
-              "fair_odds": 1.88
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.5205,
-              "fair_odds": 1.92
-            }
-          ]
-        },
-        {
-          "home": "Milan",
-          "away": "Parma",
-          "league": "I1",
-          "league_name": "Serie A",
-          "kickoff": "2026-12-06T19:45:00Z",
-          "xg": [
-            2.26,
-            0.55
-          ],
-          "best_pick": {
-            "market": "1X",
-            "selection": "Milan ou nul",
-            "probability": 0.8946,
-            "fair_odds": 1.12
-          },
-          "top_markets": [
-            {
-              "market": "1X",
-              "selection": "Milan ou nul",
-              "probability": 0.8946,
-              "fair_odds": 1.12
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.8402,
-              "fair_odds": 1.19
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7741,
-              "fair_odds": 1.29
-            },
-            {
-              "market": "1",
-              "selection": "Victoire Milan",
-              "probability": 0.7348,
-              "fair_odds": 1.36
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.6159,
-              "fair_odds": 1.62
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.5322,
-              "fair_odds": 1.88
-            }
-          ]
-        },
-        {
-          "home": "Schalke 04",
-          "away": "Dortmund",
-          "league": "D1",
-          "league_name": "Bundesliga",
-          "kickoff": "2026-12-06T14:30:00Z",
-          "xg": [
-            0.33,
-            1.59
-          ],
-          "best_pick": {
-            "market": "X2",
-            "selection": "Dortmund ou nul",
-            "probability": 0.8563,
-            "fair_odds": 1.17
-          },
-          "top_markets": [
-            {
-              "market": "X2",
-              "selection": "Dortmund ou nul",
-              "probability": 0.8563,
-              "fair_odds": 1.17
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7758,
-              "fair_odds": 1.29
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.7727,
-              "fair_odds": 1.29
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.6984,
-              "fair_odds": 1.43
-            },
-            {
-              "market": "2",
-              "selection": "Victoire Dortmund",
-              "probability": 0.6321,
-              "fair_odds": 1.58
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.5758,
-              "fair_odds": 1.74
-            }
-          ]
-        },
-        {
-          "home": "Elversberg",
-          "away": "Stuttgart",
-          "league": "D1",
-          "league_name": "Bundesliga",
-          "kickoff": "2026-12-06T16:30:00Z",
-          "xg": [
-            1.5,
-            2.07
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8763,
-            "fair_odds": 1.14
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.8763,
-              "fair_odds": 1.14
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7548,
-              "fair_odds": 1.32
-            },
-            {
-              "market": "X2",
-              "selection": "Stuttgart ou nul",
-              "probability": 0.7068,
-              "fair_odds": 1.41
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.6927,
-              "fair_odds": 1.44
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.6839,
-              "fair_odds": 1.46
-            },
-            {
-              "market": "1X",
-              "selection": "Elversberg ou nul",
-              "probability": 0.5383,
-              "fair_odds": 1.86
-            }
-          ]
-        },
-        {
-          "home": "Troyes",
-          "away": "Lyon",
-          "league": "F1",
-          "league_name": "Ligue 1",
-          "kickoff": "2026-12-06T14:00:00Z",
-          "xg": [
-            0.82,
-            1.48
-          ],
-          "best_pick": {
-            "market": "X2",
-            "selection": "Lyon ou nul",
-            "probability": 0.7333,
-            "fair_odds": 1.36
-          },
-          "top_markets": [
-            {
-              "market": "X2",
-              "selection": "Lyon ou nul",
-              "probability": 0.7333,
-              "fair_odds": 1.36
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.73,
-              "fair_odds": 1.37
-            },
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.6766,
-              "fair_odds": 1.48
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.5947,
-              "fair_odds": 1.68
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.5604,
-              "fair_odds": 1.78
-            },
-            {
-              "market": "1X",
-              "selection": "Troyes ou nul",
-              "probability": 0.5368,
-              "fair_odds": 1.86
-            }
-          ]
-        },
-        {
-          "home": "Rennes",
-          "away": "Brest",
-          "league": "F1",
-          "league_name": "Ligue 1",
-          "kickoff": "2026-12-06T16:15:00Z",
-          "xg": [
-            1.85,
-            1.73
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8764,
-            "fair_odds": 1.14
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.8764,
-              "fair_odds": 1.14
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7602,
-              "fair_odds": 1.32
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.6973,
-              "fair_odds": 1.43
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.6928,
-              "fair_odds": 1.44
-            },
-            {
-              "market": "1X",
-              "selection": "Rennes ou nul",
-              "probability": 0.6583,
-              "fair_odds": 1.52
-            },
-            {
-              "market": "X2",
-              "selection": "Brest ou nul",
-              "probability": 0.5815,
-              "fair_odds": 1.72
-            }
-          ]
-        },
-        {
-          "home": "Marseille",
-          "away": "Nice",
-          "league": "F1",
-          "league_name": "Ligue 1",
-          "kickoff": "2026-12-06T19:45:00Z",
-          "xg": [
-            2.18,
-            1.36
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8728,
-            "fair_odds": 1.15
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.8728,
-              "fair_odds": 1.15
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7895,
-              "fair_odds": 1.27
-            },
-            {
-              "market": "1X",
-              "selection": "Marseille ou nul",
-              "probability": 0.7539,
-              "fair_odds": 1.33
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.6866,
-              "fair_odds": 1.46
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.6641,
-              "fair_odds": 1.51
-            },
-            {
-              "market": "1",
-              "selection": "Victoire Marseille",
-              "probability": 0.5434,
-              "fair_odds": 1.84
             }
           ]
         }
       ],
       "combo": {
-        "available": true,
-        "joint_probability": 0.5997,
-        "fair_combined_odds": 1.67,
-        "picks": [
-          {
-            "match": "Milan vs Parma",
-            "league_name": "Serie A",
-            "market": "1X",
-            "selection": "Milan ou nul",
-            "probability": 0.8946,
-            "fair_odds": 1.12,
-            "xg": "2.26 – 0.55"
-          },
-          {
-            "match": "Rennes vs Brest",
-            "league_name": "Ligue 1",
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8764,
-            "fair_odds": 1.14,
-            "xg": "1.85 – 1.73"
-          },
-          {
-            "match": "Elversberg vs Stuttgart",
-            "league_name": "Bundesliga",
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8763,
-            "fair_odds": 1.14,
-            "xg": "1.50 – 2.07"
-          },
-          {
-            "match": "Marseille vs Nice",
-            "league_name": "Ligue 1",
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.8728,
-            "fair_odds": 1.15,
-            "xg": "2.18 – 1.36"
-          }
-        ]
+        "available": false,
+        "reason": "Pas assez de sélections au-dessus de 65% de confiance (1 disponibles, 4 requises)."
       }
     },
     {
@@ -960,50 +96,50 @@
           "kickoff": "2026-12-07T20:00:00Z",
           "xg": [
             2.48,
-            0.85
+            0.86
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8497,
+            "probability": 0.8499,
             "fair_odds": 1.18
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8497,
+              "probability": 0.8499,
               "fair_odds": 1.18
             },
             {
               "market": "1X",
               "selection": "Sevilla ou nul",
-              "probability": 0.8397,
+              "probability": 0.8394,
               "fair_odds": 1.19
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8157,
+              "probability": 0.8156,
               "fair_odds": 1.23
             },
             {
               "market": "1",
               "selection": "Victoire Sevilla",
-              "probability": 0.6554,
+              "probability": 0.655,
               "fair_odds": 1.53
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6477,
+              "probability": 0.6481,
               "fair_odds": 1.54
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5301,
-              "fair_odds": 1.89
+              "probability": 0.531,
+              "fair_odds": 1.88
             }
           ]
         },
@@ -1020,45 +156,45 @@
           "best_pick": {
             "market": "12",
             "selection": "Pas de nul",
-            "probability": 0.7087,
+            "probability": 0.7089,
             "fair_odds": 1.41
           },
           "top_markets": [
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7087,
+              "probability": 0.7089,
               "fair_odds": 1.41
             },
             {
               "market": "X2",
               "selection": "Sassuolo ou nul",
-              "probability": 0.6762,
+              "probability": 0.6761,
               "fair_odds": 1.48
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6475,
+              "probability": 0.6482,
               "fair_odds": 1.54
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.6278,
+              "probability": 0.6271,
               "fair_odds": 1.59
             },
             {
               "market": "1X",
               "selection": "Venezia ou nul",
-              "probability": 0.6151,
+              "probability": 0.615,
               "fair_odds": 1.63
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5605,
-              "fair_odds": 1.78
+              "probability": 0.5599,
+              "fair_odds": 1.79
             }
           ]
         },
@@ -1075,14 +211,14 @@
           "best_pick": {
             "market": "1X",
             "selection": "Fiorentina ou nul",
-            "probability": 0.7282,
+            "probability": 0.728,
             "fair_odds": 1.37
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Fiorentina ou nul",
-              "probability": 0.7282,
+              "probability": 0.728,
               "fair_odds": 1.37
             },
             {
@@ -1094,25 +230,25 @@
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6464,
+              "probability": 0.6459,
               "fair_odds": 1.55
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.629,
+              "probability": 0.6295,
               "fair_odds": 1.59
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5623,
+              "probability": 0.5627,
               "fair_odds": 1.78
             },
             {
               "market": "X2",
               "selection": "Cagliari ou nul",
-              "probability": 0.5521,
+              "probability": 0.5523,
               "fair_odds": 1.81
             }
           ]
@@ -1141,20 +277,20 @@
           "best_pick": {
             "market": "12",
             "selection": "Pas de nul",
-            "probability": 0.7216,
+            "probability": 0.7215,
             "fair_odds": 1.39
           },
           "top_markets": [
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7216,
+              "probability": 0.7215,
               "fair_odds": 1.39
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7135,
+              "probability": 0.7127,
               "fair_odds": 1.4
             },
             {
@@ -1166,19 +302,19 @@
             {
               "market": "X2",
               "selection": "Ath Bilbao ou nul",
-              "probability": 0.5982,
+              "probability": 0.5983,
               "fair_odds": 1.67
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.551,
+              "probability": 0.552,
               "fair_odds": 1.81
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5083,
+              "probability": 0.5075,
               "fair_odds": 1.97
             }
           ]
