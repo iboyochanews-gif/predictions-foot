@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T20:58:43Z",
-    "next_update_at": "2026-12-20T02:57:40Z",
+    "generated_at": "2026-12-20T03:59:47Z",
+    "next_update_at": "2026-12-20T09:58:50Z",
     "training": {
       "n_matches": 4209,
       "date_range": "2024-08-15 → 2026-12-14",
@@ -19,7 +19,7 @@
   "days": [
     {
       "date": "2026-12-20",
-      "is_today": false,
+      "is_today": true,
       "fixtures_count": 16,
       "fixtures": [
         {
@@ -35,14 +35,14 @@
           "best_pick": {
             "market": "1X",
             "selection": "Brighton ou nul",
-            "probability": 0.903,
+            "probability": 0.9029,
             "fair_odds": 1.11
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Brighton ou nul",
-              "probability": 0.903,
+              "probability": 0.9029,
               "fair_odds": 1.11
             },
             {
@@ -54,7 +54,7 @@
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8422,
+              "probability": 0.8423,
               "fair_odds": 1.19
             },
             {
@@ -66,13 +66,13 @@
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6378,
+              "probability": 0.638,
               "fair_odds": 1.57
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5837,
+              "probability": 0.5835,
               "fair_odds": 1.71
             }
           ]
@@ -90,44 +90,44 @@
           "best_pick": {
             "market": "1X",
             "selection": "Nott'm Forest ou nul",
-            "probability": 0.74,
+            "probability": 0.7401,
             "fair_odds": 1.35
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Nott'm Forest ou nul",
-              "probability": 0.74,
+              "probability": 0.7401,
               "fair_odds": 1.35
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7295,
+              "probability": 0.7297,
               "fair_odds": 1.37
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6771,
+              "probability": 0.6778,
               "fair_odds": 1.48
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5926,
+              "probability": 0.5918,
               "fair_odds": 1.69
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5404,
+              "probability": 0.5398,
               "fair_odds": 1.85
             },
             {
               "market": "X2",
               "selection": "Everton ou nul",
-              "probability": 0.5305,
+              "probability": 0.5302,
               "fair_odds": 1.89
             }
           ]
@@ -139,50 +139,50 @@
           "league_name": "Premier League",
           "kickoff": "2026-12-20T14:00:00Z",
           "xg": [
-            1.57,
+            1.58,
             1.15
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7598,
-            "fair_odds": 1.32
+            "probability": 0.7605,
+            "fair_odds": 1.31
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7598,
-              "fair_odds": 1.32
+              "probability": 0.7605,
+              "fair_odds": 1.31
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.748,
+              "probability": 0.7482,
               "fair_odds": 1.34
             },
             {
               "market": "1X",
               "selection": "Sunderland ou nul",
-              "probability": 0.724,
+              "probability": 0.7241,
               "fair_odds": 1.38
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5458,
+              "probability": 0.5464,
               "fair_odds": 1.83
             },
             {
               "market": "X2",
               "selection": "Crystal Palace ou nul",
-              "probability": 0.528,
-              "fair_odds": 1.89
+              "probability": 0.5277,
+              "fair_odds": 1.9
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.5115,
+              "probability": 0.5125,
               "fair_odds": 1.95
             }
           ]
@@ -194,50 +194,50 @@
           "league_name": "Premier League",
           "kickoff": "2026-12-20T16:30:00Z",
           "xg": [
-            2.71,
-            0.69
+            2.72,
+            0.7
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Arsenal ou nul",
-            "probability": 0.8922,
+            "probability": 0.8923,
             "fair_odds": 1.12
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Arsenal ou nul",
-              "probability": 0.8922,
+              "probability": 0.8923,
               "fair_odds": 1.12
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8595,
+              "probability": 0.8596,
               "fair_odds": 1.16
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8564,
+              "probability": 0.8568,
               "fair_odds": 1.17
             },
             {
               "market": "1",
               "selection": "Victoire Arsenal",
-              "probability": 0.7517,
+              "probability": 0.7519,
               "fair_odds": 1.33
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6614,
+              "probability": 0.6622,
               "fair_odds": 1.51
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.53,
+              "probability": 0.5297,
               "fair_odds": 1.89
             }
           ]
@@ -268,31 +268,31 @@
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8037,
+              "probability": 0.8036,
               "fair_odds": 1.24
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7872,
+              "probability": 0.7868,
               "fair_odds": 1.27
             },
             {
               "market": "1",
               "selection": "Victoire Vallecano",
-              "probability": 0.6393,
+              "probability": 0.6392,
               "fair_odds": 1.56
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.5514,
-              "fair_odds": 1.81
+              "probability": 0.5509,
+              "fair_odds": 1.82
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.52,
+              "probability": 0.5203,
               "fair_odds": 1.92
             }
           ]
@@ -310,14 +310,14 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7426,
+            "probability": 0.7427,
             "fair_odds": 1.35
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7426,
+              "probability": 0.7427,
               "fair_odds": 1.35
             },
             {
@@ -335,7 +335,7 @@
             {
               "market": "1X",
               "selection": "Celta ou nul",
-              "probability": 0.5318,
+              "probability": 0.5317,
               "fair_odds": 1.88
             },
             {
@@ -347,8 +347,8 @@
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5116,
-              "fair_odds": 1.95
+              "probability": 0.5115,
+              "fair_odds": 1.96
             }
           ]
         },
@@ -365,44 +365,44 @@
           "best_pick": {
             "market": "-2.5",
             "selection": "Moins de 3 buts",
-            "probability": 0.7022,
+            "probability": 0.7033,
             "fair_odds": 1.42
           },
           "top_markets": [
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.7022,
+              "probability": 0.7033,
               "fair_odds": 1.42
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.6948,
+              "probability": 0.6947,
               "fair_odds": 1.44
             },
             {
               "market": "X2",
               "selection": "Levante ou nul",
-              "probability": 0.6913,
-              "fair_odds": 1.45
+              "probability": 0.6921,
+              "fair_odds": 1.44
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.6277,
+              "probability": 0.629,
               "fair_odds": 1.59
             },
             {
               "market": "1X",
               "selection": "Getafe ou nul",
-              "probability": 0.6139,
+              "probability": 0.6132,
               "fair_odds": 1.63
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.573,
+              "probability": 0.5718,
               "fair_odds": 1.75
             }
           ]
@@ -414,20 +414,20 @@
           "league_name": "La Liga",
           "kickoff": "2026-12-20T17:30:00Z",
           "xg": [
-            1.74,
+            1.73,
             1.03
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Alaves ou nul",
-            "probability": 0.768,
+            "probability": 0.7678,
             "fair_odds": 1.3
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Alaves ou nul",
-              "probability": 0.768,
+              "probability": 0.7678,
               "fair_odds": 1.3
             },
             {
@@ -439,19 +439,19 @@
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7614,
+              "probability": 0.7613,
               "fair_odds": 1.31
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5335,
+              "probability": 0.5337,
               "fair_odds": 1.87
             },
             {
               "market": "1",
               "selection": "Victoire Alaves",
-              "probability": 0.5294,
+              "probability": 0.5291,
               "fair_odds": 1.89
             },
             {
@@ -475,20 +475,20 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7229,
+            "probability": 0.7225,
             "fair_odds": 1.38
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7229,
+              "probability": 0.7225,
               "fair_odds": 1.38
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7213,
+              "probability": 0.7212,
               "fair_odds": 1.39
             },
             {
@@ -500,20 +500,20 @@
             {
               "market": "1X",
               "selection": "Fiorentina ou nul",
-              "probability": 0.5998,
+              "probability": 0.5999,
               "fair_odds": 1.67
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5373,
+              "probability": 0.5377,
               "fair_odds": 1.86
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5144,
-              "fair_odds": 1.94
+              "probability": 0.514,
+              "fair_odds": 1.95
             }
           ]
         },
@@ -530,44 +530,44 @@
           "best_pick": {
             "market": "1X",
             "selection": "Torino ou nul",
-            "probability": 0.7682,
+            "probability": 0.7681,
             "fair_odds": 1.3
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Torino ou nul",
-              "probability": 0.7682,
+              "probability": 0.7681,
               "fair_odds": 1.3
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7394,
+              "probability": 0.7392,
               "fair_odds": 1.35
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6695,
+              "probability": 0.669,
               "fair_odds": 1.49
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.6011,
+              "probability": 0.6016,
               "fair_odds": 1.66
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5683,
+              "probability": 0.5687,
               "fair_odds": 1.76
             },
             {
               "market": "1",
               "selection": "Victoire Torino",
-              "probability": 0.5076,
+              "probability": 0.5073,
               "fair_odds": 1.97
             }
           ]
@@ -598,32 +598,32 @@
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7192,
+              "probability": 0.7194,
               "fair_odds": 1.39
             },
             {
               "market": "X2",
               "selection": "Monza ou nul",
-              "probability": 0.7041,
+              "probability": 0.7038,
               "fair_odds": 1.42
             },
             {
               "market": "1X",
               "selection": "Venezia ou nul",
-              "probability": 0.5603,
+              "probability": 0.5606,
               "fair_odds": 1.78
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5415,
+              "probability": 0.5413,
               "fair_odds": 1.85
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5172,
-              "fair_odds": 1.93
+              "probability": 0.5168,
+              "fair_odds": 1.94
             }
           ]
         },
@@ -635,7 +635,7 @@
           "kickoff": "2026-12-20T17:00:00Z",
           "xg": [
             1.47,
-            0.99
+            0.98
           ],
           "best_pick": {
             "market": "12",
@@ -659,25 +659,25 @@
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7092,
+              "probability": 0.7089,
               "fair_odds": 1.41
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5543,
+              "probability": 0.5546,
               "fair_odds": 1.8
             },
             {
               "market": "X2",
               "selection": "Udinese ou nul",
-              "probability": 0.5214,
+              "probability": 0.5215,
               "fair_odds": 1.92
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5119,
+              "probability": 0.5122,
               "fair_odds": 1.95
             }
           ]
@@ -690,19 +690,19 @@
           "kickoff": "2026-12-20T19:45:00Z",
           "xg": [
             1.33,
-            1.24
+            1.23
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7304,
+            "probability": 0.73,
             "fair_odds": 1.37
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7304,
+              "probability": 0.73,
               "fair_odds": 1.37
             },
             {
@@ -714,25 +714,25 @@
             {
               "market": "1X",
               "selection": "Atalanta ou nul",
-              "probability": 0.6772,
+              "probability": 0.6775,
               "fair_odds": 1.48
             },
             {
               "market": "X2",
               "selection": "Napoli ou nul",
-              "probability": 0.597,
+              "probability": 0.5967,
               "fair_odds": 1.68
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5277,
-              "fair_odds": 1.9
+              "probability": 0.5282,
+              "fair_odds": 1.89
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5263,
+              "probability": 0.5258,
               "fair_odds": 1.9
             }
           ]
@@ -750,14 +750,14 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8362,
+            "probability": 0.8361,
             "fair_odds": 1.2
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8362,
+              "probability": 0.8361,
               "fair_odds": 1.2
             },
             {
@@ -775,19 +775,19 @@
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6259,
+              "probability": 0.6258,
               "fair_odds": 1.6
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.6054,
+              "probability": 0.6053,
               "fair_odds": 1.65
             },
             {
               "market": "1",
               "selection": "Victoire Freiburg",
-              "probability": 0.5314,
+              "probability": 0.5315,
               "fair_odds": 1.88
             }
           ]
@@ -805,14 +805,14 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7874,
+            "probability": 0.7873,
             "fair_odds": 1.27
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7874,
+              "probability": 0.7873,
               "fair_odds": 1.27
             },
             {
@@ -824,25 +824,25 @@
             {
               "market": "X2",
               "selection": "Hoffenheim ou nul",
-              "probability": 0.7201,
+              "probability": 0.7199,
               "fair_odds": 1.39
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5696,
+              "probability": 0.5695,
               "fair_odds": 1.76
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.5506,
+              "probability": 0.5504,
               "fair_odds": 1.82
             },
             {
               "market": "1X",
               "selection": "Union Berlin ou nul",
-              "probability": 0.5368,
+              "probability": 0.537,
               "fair_odds": 1.86
             }
           ]
@@ -854,50 +854,50 @@
           "league_name": "Bundesliga",
           "kickoff": "2026-12-20T18:30:00Z",
           "xg": [
-            1.05,
+            1.06,
             1.26
           ],
           "best_pick": {
             "market": "12",
             "selection": "Pas de nul",
-            "probability": 0.7321,
+            "probability": 0.7323,
             "fair_odds": 1.37
           },
           "top_markets": [
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7321,
+              "probability": 0.7323,
               "fair_odds": 1.37
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6762,
+              "probability": 0.6772,
               "fair_odds": 1.48
             },
             {
               "market": "1X",
               "selection": "Schalke 04 ou nul",
-              "probability": 0.6459,
+              "probability": 0.6463,
               "fair_odds": 1.55
             },
             {
               "market": "X2",
               "selection": "M'gladbach ou nul",
-              "probability": 0.622,
+              "probability": 0.6214,
               "fair_odds": 1.61
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5939,
-              "fair_odds": 1.68
+              "probability": 0.5926,
+              "fair_odds": 1.69
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5294,
+              "probability": 0.5283,
               "fair_odds": 1.89
             }
           ]
@@ -913,7 +913,7 @@
             "league_name": "Premier League",
             "market": "1X",
             "selection": "Brighton ou nul",
-            "probability": 0.903,
+            "probability": 0.9029,
             "fair_odds": 1.11,
             "xg": "2.70 – 0.59"
           },
@@ -922,16 +922,16 @@
             "league_name": "Premier League",
             "market": "1X",
             "selection": "Arsenal ou nul",
-            "probability": 0.8922,
+            "probability": 0.8923,
             "fair_odds": 1.12,
-            "xg": "2.71 – 0.69"
+            "xg": "2.72 – 0.70"
           },
           {
             "match": "Freiburg vs Stuttgart",
             "league_name": "Bundesliga",
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8362,
+            "probability": 0.8361,
             "fair_odds": 1.2,
             "xg": "2.06 – 1.17"
           },
@@ -965,32 +965,32 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.9305,
+            "probability": 0.9307,
             "fair_odds": 1.07
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.9305,
+              "probability": 0.9307,
               "fair_odds": 1.07
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.8025,
+              "probability": 0.803,
               "fair_odds": 1.25
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.7789,
+              "probability": 0.7792,
               "fair_odds": 1.28
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7654,
+              "probability": 0.7655,
               "fair_odds": 1.31
             },
             {
@@ -1002,7 +1002,7 @@
             {
               "market": "X2",
               "selection": "Aston Villa ou nul",
-              "probability": 0.5662,
+              "probability": 0.5661,
               "fair_odds": 1.77
             }
           ]
@@ -1020,14 +1020,14 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7966,
+            "probability": 0.7965,
             "fair_odds": 1.26
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7966,
+              "probability": 0.7965,
               "fair_odds": 1.26
             },
             {
@@ -1039,25 +1039,25 @@
             {
               "market": "1X",
               "selection": "Ath Bilbao ou nul",
-              "probability": 0.6799,
+              "probability": 0.6798,
               "fair_odds": 1.47
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.592,
+              "probability": 0.5919,
               "fair_odds": 1.69
             },
             {
               "market": "X2",
               "selection": "Betis ou nul",
-              "probability": 0.584,
+              "probability": 0.5841,
               "fair_odds": 1.71
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.564,
+              "probability": 0.5638,
               "fair_odds": 1.77
             }
           ]
