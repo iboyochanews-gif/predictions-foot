@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T03:59:47Z",
-    "next_update_at": "2026-12-20T09:58:50Z",
+    "generated_at": "2026-12-20T11:46:25Z",
+    "next_update_at": "2026-12-20T17:45:17Z",
     "training": {
       "n_matches": 4209,
       "date_range": "2024-08-15 → 2026-12-14",
@@ -20,7 +20,7 @@
     {
       "date": "2026-12-20",
       "is_today": true,
-      "fixtures_count": 16,
+      "fixtures_count": 15,
       "fixtures": [
         {
           "home": "Brighton",
@@ -459,61 +459,6 @@
               "selection": "3 buts ou plus",
               "probability": 0.5217,
               "fair_odds": 1.92
-            }
-          ]
-        },
-        {
-          "home": "Fiorentina",
-          "away": "Bologna",
-          "league": "I1",
-          "league_name": "Serie A",
-          "kickoff": "2026-12-20T11:30:00Z",
-          "xg": [
-            1.13,
-            1.39
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.7225,
-            "fair_odds": 1.38
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7225,
-              "fair_odds": 1.38
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7212,
-              "fair_odds": 1.39
-            },
-            {
-              "market": "X2",
-              "selection": "Bologna ou nul",
-              "probability": 0.6789,
-              "fair_odds": 1.47
-            },
-            {
-              "market": "1X",
-              "selection": "Fiorentina ou nul",
-              "probability": 0.5999,
-              "fair_odds": 1.67
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.5377,
-              "fair_odds": 1.86
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.514,
-              "fair_odds": 1.95
             }
           ]
         },
