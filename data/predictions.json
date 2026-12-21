@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T21:13:06Z",
-    "next_update_at": "2026-12-21T03:11:59Z",
+    "generated_at": "2026-12-21T04:31:04Z",
+    "next_update_at": "2026-12-21T10:30:04Z",
     "training": {
       "n_matches": 4209,
       "date_range": "2024-08-15 → 2026-12-14",
@@ -19,7 +19,7 @@
   "days": [
     {
       "date": "2026-12-21",
-      "is_today": false,
+      "is_today": true,
       "fixtures_count": 2,
       "fixtures": [
         {
@@ -35,32 +35,32 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.9305,
+            "probability": 0.9307,
             "fair_odds": 1.07
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.9305,
+              "probability": 0.9307,
               "fair_odds": 1.07
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.8025,
+              "probability": 0.803,
               "fair_odds": 1.25
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.7789,
+              "probability": 0.7792,
               "fair_odds": 1.28
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7654,
+              "probability": 0.7655,
               "fair_odds": 1.31
             },
             {
@@ -72,7 +72,7 @@
             {
               "market": "X2",
               "selection": "Aston Villa ou nul",
-              "probability": 0.5662,
+              "probability": 0.5661,
               "fair_odds": 1.77
             }
           ]
@@ -90,14 +90,14 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7966,
+            "probability": 0.7965,
             "fair_odds": 1.26
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7966,
+              "probability": 0.7965,
               "fair_odds": 1.26
             },
             {
@@ -109,25 +109,25 @@
             {
               "market": "1X",
               "selection": "Ath Bilbao ou nul",
-              "probability": 0.6799,
+              "probability": 0.6798,
               "fair_odds": 1.47
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.592,
+              "probability": 0.5919,
               "fair_odds": 1.69
             },
             {
               "market": "X2",
               "selection": "Betis ou nul",
-              "probability": 0.584,
+              "probability": 0.5841,
               "fair_odds": 1.71
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.564,
+              "probability": 0.5638,
               "fair_odds": 1.77
             }
           ]
