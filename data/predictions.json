@@ -1,142 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T14:30:54Z",
-    "next_update_at": "2026-12-21T20:29:54Z",
+    "generated_at": "2026-12-22T00:10:00Z",
+    "next_update_at": "2026-12-22T06:08:49Z",
     "training": {
-      "n_matches": 4209,
-      "date_range": "2024-08-15 → 2026-12-14",
+      "n_matches": 4248,
+      "date_range": "2024-08-15 → 2026-12-21",
       "n_teams": 121
     },
     "model": "Dixon-Coles + Elo + Forme récente (ensemble pondéré)",
     "params": {
       "min_confidence": 0.65,
       "combo_size": 4,
-      "dixon_coles_home_adv": 0.226,
+      "dixon_coles_home_adv": 0.211,
       "dixon_coles_rho": -0.039
     },
     "status": "ok"
   },
-  "days": [
-    {
-      "date": "2026-12-21",
-      "is_today": true,
-      "fixtures_count": 2,
-      "fixtures": [
-        {
-          "home": "Chelsea",
-          "away": "Aston Villa",
-          "league": "E0",
-          "league_name": "Premier League",
-          "kickoff": "2026-12-21T20:00:00Z",
-          "xg": [
-            2.34,
-            1.96
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.9307,
-            "fair_odds": 1.07
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.9307,
-              "fair_odds": 1.07
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.803,
-              "fair_odds": 1.25
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.7792,
-              "fair_odds": 1.28
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7655,
-              "fair_odds": 1.31
-            },
-            {
-              "market": "1X",
-              "selection": "Chelsea ou nul",
-              "probability": 0.6684,
-              "fair_odds": 1.5
-            },
-            {
-              "market": "X2",
-              "selection": "Aston Villa ou nul",
-              "probability": 0.5661,
-              "fair_odds": 1.77
-            }
-          ]
-        },
-        {
-          "home": "Ath Bilbao",
-          "away": "Betis",
-          "league": "SP1",
-          "league_name": "La Liga",
-          "kickoff": "2026-12-21T20:00:00Z",
-          "xg": [
-            1.63,
-            1.31
-          ],
-          "best_pick": {
-            "market": "+1.5",
-            "selection": "2 buts ou plus",
-            "probability": 0.7965,
-            "fair_odds": 1.26
-          },
-          "top_markets": [
-            {
-              "market": "+1.5",
-              "selection": "2 buts ou plus",
-              "probability": 0.7965,
-              "fair_odds": 1.26
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.7361,
-              "fair_odds": 1.36
-            },
-            {
-              "market": "1X",
-              "selection": "Ath Bilbao ou nul",
-              "probability": 0.6798,
-              "fair_odds": 1.47
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.5919,
-              "fair_odds": 1.69
-            },
-            {
-              "market": "X2",
-              "selection": "Betis ou nul",
-              "probability": 0.5841,
-              "fair_odds": 1.71
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.5638,
-              "fair_odds": 1.77
-            }
-          ]
-        }
-      ],
-      "combo": {
-        "available": false,
-        "reason": "Pas assez de sélections au-dessus de 65% de confiance (2 disponibles, 4 requises)."
-      }
-    }
-  ]
+  "days": []
 }
