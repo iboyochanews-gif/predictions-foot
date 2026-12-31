@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T05:27:08Z",
-    "next_update_at": "2026-12-31T11:25:59Z",
+    "generated_at": "2026-12-31T14:00:50Z",
+    "next_update_at": "2026-12-31T19:59:41Z",
     "training": {
-      "n_matches": 4258,
-      "date_range": "2024-08-15 → 2026-12-27",
+      "n_matches": 4268,
+      "date_range": "2024-08-15 → 2026-12-30",
       "n_teams": 121
     },
     "model": "Dixon-Coles + Elo + Forme récente (ensemble pondéré)",
     "params": {
       "min_confidence": 0.65,
       "combo_size": 4,
-      "dixon_coles_home_adv": 0.212,
-      "dixon_coles_rho": -0.047
+      "dixon_coles_home_adv": 0.204,
+      "dixon_coles_rho": -0.054
     },
     "status": "ok"
   },
@@ -29,51 +29,51 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-01T20:00:00Z",
           "xg": [
-            1.52,
-            0.66
+            1.65,
+            0.59
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Leeds ou nul",
-            "probability": 0.8103,
-            "fair_odds": 1.23
+            "probability": 0.8398,
+            "fair_odds": 1.19
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Leeds ou nul",
-              "probability": 0.8103,
-              "fair_odds": 1.23
+              "probability": 0.8398,
+              "fair_odds": 1.19
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7611,
-              "fair_odds": 1.31
+              "probability": 0.7811,
+              "fair_odds": 1.28
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6461,
-              "fair_odds": 1.55
-            },
-            {
-              "market": "-2.5",
-              "selection": "Moins de 3 buts",
-              "probability": 0.6278,
-              "fair_odds": 1.59
+              "probability": 0.661,
+              "fair_odds": 1.51
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.6167,
-              "fair_odds": 1.62
+              "probability": 0.6353,
+              "fair_odds": 1.57
             },
             {
               "market": "1",
               "selection": "Victoire Leeds",
-              "probability": 0.5714,
-              "fair_odds": 1.75
+              "probability": 0.6208,
+              "fair_odds": 1.61
+            },
+            {
+              "market": "-2.5",
+              "selection": "Moins de 3 buts",
+              "probability": 0.6116,
+              "fair_odds": 1.64
             }
           ]
         }
@@ -95,50 +95,50 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-02T12:30:00Z",
           "xg": [
-            2.6,
-            0.75
+            2.41,
+            0.77
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Brighton ou nul",
-            "probability": 0.8586,
-            "fair_odds": 1.16
+            "probability": 0.8432,
+            "fair_odds": 1.19
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Brighton ou nul",
-              "probability": 0.8586,
-              "fair_odds": 1.16
+              "probability": 0.8432,
+              "fair_odds": 1.19
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8499,
-              "fair_odds": 1.18
+              "probability": 0.8302,
+              "fair_odds": 1.2
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8353,
-              "fair_odds": 1.2
+              "probability": 0.8183,
+              "fair_odds": 1.22
             },
             {
               "market": "1",
               "selection": "Victoire Brighton",
-              "probability": 0.6939,
-              "fair_odds": 1.44
+              "probability": 0.6615,
+              "fair_odds": 1.51
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6492,
-              "fair_odds": 1.54
+              "probability": 0.6156,
+              "fair_odds": 1.62
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5083,
+              "probability": 0.5064,
               "fair_odds": 1.97
             }
           ]
@@ -150,51 +150,51 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-02T15:00:00Z",
           "xg": [
-            2.61,
-            0.97
+            2.64,
+            0.91
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8756,
-            "fair_odds": 1.14
+            "probability": 0.8731,
+            "fair_odds": 1.15
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8756,
-              "fair_odds": 1.14
-            },
-            {
-              "market": "12",
-              "selection": "Pas de nul",
-              "probability": 0.8338,
-              "fair_odds": 1.2
+              "probability": 0.8731,
+              "fair_odds": 1.15
             },
             {
               "market": "1X",
               "selection": "Brentford ou nul",
-              "probability": 0.8333,
-              "fair_odds": 1.2
+              "probability": 0.8493,
+              "fair_odds": 1.18
             },
             {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.6934,
-              "fair_odds": 1.44
+              "market": "12",
+              "selection": "Pas de nul",
+              "probability": 0.8426,
+              "fair_odds": 1.19
             },
             {
               "market": "1",
               "selection": "Victoire Brentford",
-              "probability": 0.6671,
-              "fair_odds": 1.5
+              "probability": 0.6919,
+              "fair_odds": 1.45
+            },
+            {
+              "market": "+2.5",
+              "selection": "3 buts ou plus",
+              "probability": 0.6884,
+              "fair_odds": 1.45
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.58,
-              "fair_odds": 1.72
+              "probability": 0.5593,
+              "fair_odds": 1.79
             }
           ]
         },
@@ -205,51 +205,51 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-02T15:00:00Z",
           "xg": [
-            2.84,
-            0.55
+            3.01,
+            0.5
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Arsenal ou nul",
-            "probability": 0.9323,
-            "fair_odds": 1.07
+            "probability": 0.9439,
+            "fair_odds": 1.06
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Arsenal ou nul",
-              "probability": 0.9323,
-              "fair_odds": 1.07
+              "probability": 0.9439,
+              "fair_odds": 1.06
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8737,
-              "fair_odds": 1.14
+              "probability": 0.8848,
+              "fair_odds": 1.13
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8536,
-              "fair_odds": 1.17
+              "probability": 0.8666,
+              "fair_odds": 1.15
             },
             {
               "market": "1",
               "selection": "Victoire Arsenal",
-              "probability": 0.806,
-              "fair_odds": 1.24
+              "probability": 0.8286,
+              "fair_odds": 1.21
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6566,
-              "fair_odds": 1.52
+              "probability": 0.679,
+              "fair_odds": 1.47
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.6007,
-              "fair_odds": 1.66
+              "probability": 0.6264,
+              "fair_odds": 1.6
             }
           ]
         },
@@ -260,51 +260,51 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-02T15:00:00Z",
           "xg": [
-            2.76,
-            0.77
+            3.19,
+            0.78
           ],
           "best_pick": {
-            "market": "1X",
-            "selection": "Liverpool ou nul",
-            "probability": 0.8748,
-            "fair_odds": 1.14
+            "market": "+1.5",
+            "selection": "2 buts ou plus",
+            "probability": 0.9086,
+            "fair_odds": 1.1
           },
           "top_markets": [
             {
-              "market": "1X",
-              "selection": "Liverpool ou nul",
-              "probability": 0.8748,
-              "fair_odds": 1.14
-            },
-            {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8694,
-              "fair_odds": 1.15
+              "probability": 0.9086,
+              "fair_odds": 1.1
+            },
+            {
+              "market": "1X",
+              "selection": "Liverpool ou nul",
+              "probability": 0.8995,
+              "fair_odds": 1.11
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8564,
-              "fair_odds": 1.17
+              "probability": 0.8765,
+              "fair_odds": 1.14
             },
             {
               "market": "1",
               "selection": "Victoire Liverpool",
-              "probability": 0.7312,
-              "fair_odds": 1.37
+              "probability": 0.7761,
+              "fair_odds": 1.29
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6831,
-              "fair_odds": 1.46
+              "probability": 0.7568,
+              "fair_odds": 1.32
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5052,
-              "fair_odds": 1.98
+              "probability": 0.5236,
+              "fair_odds": 1.91
             }
           ]
         },
@@ -315,51 +315,51 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-02T15:00:00Z",
           "xg": [
-            1.43,
-            0.8
+            1.5,
+            0.83
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Nott'm Forest ou nul",
-            "probability": 0.7758,
-            "fair_odds": 1.29
+            "probability": 0.7794,
+            "fair_odds": 1.28
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Nott'm Forest ou nul",
-              "probability": 0.7758,
-              "fair_odds": 1.29
+              "probability": 0.7794,
+              "fair_odds": 1.28
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7395,
-              "fair_odds": 1.35
+              "probability": 0.7466,
+              "fair_odds": 1.34
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6571,
-              "fair_odds": 1.52
+              "probability": 0.6825,
+              "fair_odds": 1.47
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.6163,
-              "fair_odds": 1.62
+              "probability": 0.5882,
+              "fair_odds": 1.7
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5766,
-              "fair_odds": 1.73
+              "probability": 0.5548,
+              "fair_odds": 1.8
             },
             {
               "market": "1",
               "selection": "Victoire Nott'm Forest",
-              "probability": 0.5153,
-              "fair_odds": 1.94
+              "probability": 0.526,
+              "fair_odds": 1.9
             }
           ]
         },
@@ -370,51 +370,51 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-02T17:30:00Z",
           "xg": [
-            1.41,
-            1.55
+            1.62,
+            1.49
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8003,
-            "fair_odds": 1.25
+            "probability": 0.8224,
+            "fair_odds": 1.22
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8003,
-              "fair_odds": 1.25
+              "probability": 0.8224,
+              "fair_odds": 1.22
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.728,
-              "fair_odds": 1.37
-            },
-            {
-              "market": "X2",
-              "selection": "Aston Villa ou nul",
-              "probability": 0.6646,
-              "fair_odds": 1.5
+              "probability": 0.7381,
+              "fair_odds": 1.35
             },
             {
               "market": "1X",
               "selection": "Bournemouth ou nul",
-              "probability": 0.6073,
-              "fair_odds": 1.65
+              "probability": 0.6581,
+              "fair_odds": 1.52
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.6008,
+              "probability": 0.6269,
+              "fair_odds": 1.6
+            },
+            {
+              "market": "X2",
+              "selection": "Aston Villa ou nul",
+              "probability": 0.6038,
               "fair_odds": 1.66
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.568,
-              "fair_odds": 1.76
+              "probability": 0.6009,
+              "fair_odds": 1.66
             }
           ]
         },
@@ -425,50 +425,50 @@
           "league_name": "La Liga",
           "kickoff": "2027-01-02T13:00:00Z",
           "xg": [
-            1.1,
-            2.06
+            1.09,
+            2.07
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8275,
+            "probability": 0.8284,
             "fair_odds": 1.21
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8275,
+              "probability": 0.8284,
               "fair_odds": 1.21
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7735,
+              "probability": 0.7733,
               "fair_odds": 1.29
             },
             {
               "market": "X2",
               "selection": "Ath Madrid ou nul",
-              "probability": 0.7498,
+              "probability": 0.7515,
               "fair_odds": 1.33
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6108,
+              "probability": 0.6112,
               "fair_odds": 1.64
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5858,
+              "probability": 0.5855,
               "fair_odds": 1.71
             },
             {
               "market": "2",
               "selection": "Victoire Ath Madrid",
-              "probability": 0.5234,
+              "probability": 0.5248,
               "fair_odds": 1.91
             }
           ]
@@ -486,44 +486,44 @@
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7335,
+            "probability": 0.7336,
             "fair_odds": 1.36
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7335,
+              "probability": 0.7336,
               "fair_odds": 1.36
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7184,
+              "probability": 0.7172,
               "fair_odds": 1.39
             },
             {
               "market": "1X",
               "selection": "Levante ou nul",
-              "probability": 0.6526,
-              "fair_odds": 1.53
+              "probability": 0.6513,
+              "fair_odds": 1.54
             },
             {
               "market": "X2",
               "selection": "Valencia ou nul",
-              "probability": 0.629,
-              "fair_odds": 1.59
+              "probability": 0.6315,
+              "fair_odds": 1.58
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5298,
+              "probability": 0.5299,
               "fair_odds": 1.89
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.525,
+              "probability": 0.526,
               "fair_odds": 1.9
             }
           ]
@@ -535,51 +535,51 @@
           "league_name": "La Liga",
           "kickoff": "2027-01-02T17:30:00Z",
           "xg": [
-            2.16,
-            1.22
+            2.15,
+            1.23
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8547,
+            "probability": 0.8552,
             "fair_odds": 1.17
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8547,
+              "probability": 0.8552,
               "fair_odds": 1.17
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7743,
+              "probability": 0.7731,
               "fair_odds": 1.29
             },
             {
               "market": "1X",
               "selection": "Sociedad ou nul",
-              "probability": 0.758,
+              "probability": 0.7567,
               "fair_odds": 1.32
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6557,
+              "probability": 0.6554,
               "fair_odds": 1.53
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.6272,
+              "probability": 0.6291,
               "fair_odds": 1.59
             },
             {
               "market": "1",
               "selection": "Victoire Sociedad",
-              "probability": 0.5323,
-              "fair_odds": 1.88
+              "probability": 0.5298,
+              "fair_odds": 1.89
             }
           ]
         },
@@ -590,50 +590,50 @@
           "league_name": "La Liga",
           "kickoff": "2027-01-02T20:00:00Z",
           "xg": [
-            0.8,
-            2.31
+            0.79,
+            2.33
           ],
           "best_pick": {
             "market": "X2",
             "selection": "Barcelona ou nul",
-            "probability": 0.8552,
+            "probability": 0.8568,
             "fair_odds": 1.17
           },
           "top_markets": [
             {
               "market": "X2",
               "selection": "Barcelona ou nul",
-              "probability": 0.8552,
+              "probability": 0.8568,
               "fair_odds": 1.17
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8232,
+              "probability": 0.8238,
               "fair_odds": 1.21
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8204,
-              "fair_odds": 1.22
+              "probability": 0.8231,
+              "fair_odds": 1.21
             },
             {
               "market": "2",
               "selection": "Victoire Barcelona",
-              "probability": 0.6784,
+              "probability": 0.6805,
               "fair_odds": 1.47
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6006,
-              "fair_odds": 1.67
+              "probability": 0.604,
+              "fair_odds": 1.66
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5009,
+              "probability": 0.5007,
               "fair_odds": 2.0
             }
           ]
@@ -651,44 +651,44 @@
           "best_pick": {
             "market": "-2.5",
             "selection": "Moins de 3 buts",
-            "probability": 0.7697,
+            "probability": 0.7712,
             "fair_odds": 1.3
           },
           "top_markets": [
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.7697,
+              "probability": 0.7712,
               "fair_odds": 1.3
             },
             {
               "market": "1X",
               "selection": "Cagliari ou nul",
-              "probability": 0.6991,
+              "probability": 0.698,
               "fair_odds": 1.43
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.6787,
+              "probability": 0.679,
               "fair_odds": 1.47
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.6749,
-              "fair_odds": 1.48
+              "probability": 0.6733,
+              "fair_odds": 1.49
             },
             {
               "market": "X2",
               "selection": "Genoa ou nul",
-              "probability": 0.626,
-              "fair_odds": 1.6
+              "probability": 0.6286,
+              "fair_odds": 1.59
             },
             {
               "market": "-1.5",
               "selection": "Moins de 2 buts",
-              "probability": 0.502,
+              "probability": 0.503,
               "fair_odds": 1.99
             }
           ]
@@ -700,51 +700,51 @@
           "league_name": "Serie A",
           "kickoff": "2027-01-02T14:00:00Z",
           "xg": [
-            1.61,
+            1.6,
             0.64
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Torino ou nul",
-            "probability": 0.8168,
-            "fair_odds": 1.22
+            "probability": 0.8158,
+            "fair_odds": 1.23
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Torino ou nul",
-              "probability": 0.8168,
-              "fair_odds": 1.22
+              "probability": 0.8158,
+              "fair_odds": 1.23
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7717,
+              "probability": 0.77,
               "fair_odds": 1.3
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6624,
+              "probability": 0.6625,
               "fair_odds": 1.51
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.6175,
-              "fair_odds": 1.62
+              "probability": 0.6152,
+              "fair_odds": 1.63
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.6096,
+              "probability": 0.6103,
               "fair_odds": 1.64
             },
             {
               "market": "1",
               "selection": "Victoire Torino",
-              "probability": 0.5884,
-              "fair_odds": 1.7
+              "probability": 0.5858,
+              "fair_odds": 1.71
             }
           ]
         },
@@ -756,49 +756,49 @@
           "kickoff": "2027-01-02T14:00:00Z",
           "xg": [
             1.03,
-            2.33
+            2.34
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.852,
+            "probability": 0.8535,
             "fair_odds": 1.17
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.852,
+              "probability": 0.8535,
               "fair_odds": 1.17
             },
             {
               "market": "X2",
               "selection": "Lazio ou nul",
-              "probability": 0.8077,
+              "probability": 0.8093,
               "fair_odds": 1.24
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7967,
-              "fair_odds": 1.26
+              "probability": 0.7968,
+              "fair_odds": 1.25
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6516,
+              "probability": 0.6532,
               "fair_odds": 1.53
             },
             {
               "market": "2",
               "selection": "Victoire Lazio",
-              "probability": 0.6044,
+              "probability": 0.6061,
               "fair_odds": 1.65
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5844,
+              "probability": 0.5842,
               "fair_odds": 1.71
             }
           ]
@@ -810,51 +810,51 @@
           "league_name": "Serie A",
           "kickoff": "2027-01-02T17:00:00Z",
           "xg": [
-            3.97,
-            1.64
+            3.96,
+            1.65
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.9764,
+            "probability": 0.9765,
             "fair_odds": 1.02
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.9764,
+              "probability": 0.9765,
               "fair_odds": 1.02
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.9164,
+              "probability": 0.9162,
               "fair_odds": 1.09
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8654,
+              "probability": 0.8648,
               "fair_odds": 1.16
             },
             {
               "market": "1X",
               "selection": "Roma ou nul",
-              "probability": 0.8424,
+              "probability": 0.8416,
               "fair_odds": 1.19
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.7918,
+              "probability": 0.7931,
               "fair_odds": 1.26
             },
             {
               "market": "1",
               "selection": "Victoire Roma",
-              "probability": 0.7078,
-              "fair_odds": 1.41
+              "probability": 0.7063,
+              "fair_odds": 1.42
             }
           ]
         },
@@ -865,51 +865,51 @@
           "league_name": "Serie A",
           "kickoff": "2027-01-02T19:45:00Z",
           "xg": [
-            1.35,
-            1.92
+            1.34,
+            1.93
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.842,
+            "probability": 0.8431,
             "fair_odds": 1.19
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.842,
+              "probability": 0.8431,
               "fair_odds": 1.19
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7924,
+              "probability": 0.7921,
               "fair_odds": 1.26
             },
             {
               "market": "X2",
               "selection": "Milan ou nul",
-              "probability": 0.7241,
+              "probability": 0.7263,
               "fair_odds": 1.38
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.6361,
+              "probability": 0.6364,
               "fair_odds": 1.57
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6338,
+              "probability": 0.6346,
               "fair_odds": 1.58
             },
             {
               "market": "2",
               "selection": "Victoire Milan",
-              "probability": 0.5166,
-              "fair_odds": 1.94
+              "probability": 0.5184,
+              "fair_odds": 1.93
             }
           ]
         },
@@ -920,51 +920,51 @@
           "league_name": "Ligue 1",
           "kickoff": "2027-01-02T16:00:00Z",
           "xg": [
-            1.45,
-            1.58
+            1.44,
+            1.59
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8104,
+            "probability": 0.811,
             "fair_odds": 1.23
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8104,
+              "probability": 0.811,
               "fair_odds": 1.23
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7392,
+              "probability": 0.7383,
               "fair_odds": 1.35
             },
             {
               "market": "X2",
               "selection": "Marseille ou nul",
-              "probability": 0.6532,
+              "probability": 0.6551,
               "fair_odds": 1.53
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.6128,
+              "probability": 0.6132,
               "fair_odds": 1.63
             },
             {
               "market": "1X",
               "selection": "Brest ou nul",
-              "probability": 0.6076,
+              "probability": 0.6065,
               "fair_odds": 1.65
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.5833,
-              "fair_odds": 1.71
+              "probability": 0.5831,
+              "fair_odds": 1.72
             }
           ]
         },
@@ -976,49 +976,49 @@
           "kickoff": "2027-01-02T20:00:00Z",
           "xg": [
             1.61,
-            2.33
+            2.35
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.9078,
+            "probability": 0.9089,
             "fair_odds": 1.1
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.9078,
+              "probability": 0.9089,
               "fair_odds": 1.1
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7687,
+              "probability": 0.7686,
               "fair_odds": 1.3
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.7538,
-              "fair_odds": 1.33
+              "probability": 0.7552,
+              "fair_odds": 1.32
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.7266,
-              "fair_odds": 1.38
+              "probability": 0.7274,
+              "fair_odds": 1.37
             },
             {
               "market": "X2",
               "selection": "Rennes ou nul",
-              "probability": 0.7042,
+              "probability": 0.7061,
               "fair_odds": 1.42
             },
             {
               "market": "1X",
               "selection": "Troyes ou nul",
-              "probability": 0.5271,
+              "probability": 0.5253,
               "fair_odds": 1.9
             }
           ]
@@ -1030,50 +1030,50 @@
           "league_name": "Ligue 1",
           "kickoff": "2027-01-02T20:00:00Z",
           "xg": [
-            2.11,
-            0.72
+            2.1,
+            0.73
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Toulouse ou nul",
-            "probability": 0.8503,
+            "probability": 0.8497,
             "fair_odds": 1.18
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Toulouse ou nul",
-              "probability": 0.8503,
+              "probability": 0.8497,
               "fair_odds": 1.18
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8212,
+              "probability": 0.8198,
               "fair_odds": 1.22
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7788,
+              "probability": 0.7787,
               "fair_odds": 1.28
             },
             {
               "market": "1",
               "selection": "Victoire Toulouse",
-              "probability": 0.6715,
+              "probability": 0.6695,
               "fair_odds": 1.49
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.544,
+              "probability": 0.5422,
               "fair_odds": 1.84
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.5385,
+              "probability": 0.5374,
               "fair_odds": 1.86
             }
           ]
@@ -1085,51 +1085,51 @@
           "league_name": "Ligue 1",
           "kickoff": "2027-01-02T20:00:00Z",
           "xg": [
-            1.8,
-            1.31
+            1.79,
+            1.32
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8216,
+            "probability": 0.8224,
             "fair_odds": 1.22
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8216,
+              "probability": 0.8224,
               "fair_odds": 1.22
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7728,
-              "fair_odds": 1.29
+              "probability": 0.7718,
+              "fair_odds": 1.3
             },
             {
               "market": "1X",
               "selection": "Monaco ou nul",
-              "probability": 0.7294,
+              "probability": 0.7283,
               "fair_odds": 1.37
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.6146,
-              "fair_odds": 1.63
+              "probability": 0.6161,
+              "fair_odds": 1.62
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6009,
+              "probability": 0.601,
               "fair_odds": 1.66
             },
             {
               "market": "1",
               "selection": "Victoire Monaco",
-              "probability": 0.5022,
-              "fair_odds": 1.99
+              "probability": 0.5001,
+              "fair_odds": 2.0
             }
           ]
         },
@@ -1141,38 +1141,38 @@
           "kickoff": "2027-01-02T20:00:00Z",
           "xg": [
             1.49,
-            0.62
+            0.63
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Lorient ou nul",
-            "probability": 0.8171,
+            "probability": 0.8169,
             "fair_odds": 1.22
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Lorient ou nul",
-              "probability": 0.8171,
+              "probability": 0.8169,
               "fair_odds": 1.22
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7608,
-              "fair_odds": 1.31
+              "probability": 0.7594,
+              "fair_odds": 1.32
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.6461,
+              "probability": 0.6469,
               "fair_odds": 1.55
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.6355,
-              "fair_odds": 1.57
+              "probability": 0.6344,
+              "fair_odds": 1.58
             },
             {
               "market": "+1.5",
@@ -1183,52 +1183,52 @@
             {
               "market": "1",
               "selection": "Victoire Lorient",
-              "probability": 0.5778,
-              "fair_odds": 1.73
+              "probability": 0.5762,
+              "fair_odds": 1.74
             }
           ]
         }
       ],
       "combo": {
         "available": true,
-        "joint_probability": 0.7235,
-        "fair_combined_odds": 1.37,
+        "joint_probability": 0.7612,
+        "fair_combined_odds": 1.31,
         "picks": [
           {
             "match": "Roma vs Frosinone",
             "league_name": "Serie A",
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.9764,
+            "probability": 0.9765,
             "fair_odds": 1.02,
-            "xg": "3.97 – 1.64"
+            "xg": "3.96 – 1.65"
           },
           {
             "match": "Arsenal vs Ipswich",
             "league_name": "Premier League",
             "market": "1X",
             "selection": "Arsenal ou nul",
-            "probability": 0.9323,
-            "fair_odds": 1.07,
-            "xg": "2.84 – 0.55"
+            "probability": 0.9439,
+            "fair_odds": 1.06,
+            "xg": "3.01 – 0.50"
           },
           {
             "match": "Troyes vs Rennes",
             "league_name": "Ligue 1",
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.9078,
+            "probability": 0.9089,
             "fair_odds": 1.1,
-            "xg": "1.61 – 2.33"
+            "xg": "1.61 – 2.35"
           },
           {
-            "match": "Brentford vs Crystal Palace",
+            "match": "Liverpool vs Coventry",
             "league_name": "Premier League",
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8756,
-            "fair_odds": 1.14,
-            "xg": "2.61 – 0.97"
+            "probability": 0.9086,
+            "fair_odds": 1.1,
+            "xg": "3.19 – 0.78"
           }
         ]
       }
@@ -1245,51 +1245,51 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-03T14:00:00Z",
           "xg": [
-            1.86,
-            1.63
+            2.03,
+            1.58
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8676,
-            "fair_odds": 1.15
+            "probability": 0.8796,
+            "fair_odds": 1.14
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8676,
-              "fair_odds": 1.15
+              "probability": 0.8796,
+              "fair_odds": 1.14
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7544,
-              "fair_odds": 1.33
-            },
-            {
-              "market": "BTTS Oui",
-              "selection": "Les deux marquent",
-              "probability": 0.6835,
-              "fair_odds": 1.46
-            },
-            {
-              "market": "+2.5",
-              "selection": "3 buts ou plus",
-              "probability": 0.6777,
-              "fair_odds": 1.48
+              "probability": 0.763,
+              "fair_odds": 1.31
             },
             {
               "market": "1X",
               "selection": "Chelsea ou nul",
-              "probability": 0.6772,
-              "fair_odds": 1.48
+              "probability": 0.7079,
+              "fair_odds": 1.41
+            },
+            {
+              "market": "+2.5",
+              "selection": "3 buts ou plus",
+              "probability": 0.6982,
+              "fair_odds": 1.43
+            },
+            {
+              "market": "BTTS Oui",
+              "selection": "Les deux marquent",
+              "probability": 0.6938,
+              "fair_odds": 1.44
             },
             {
               "market": "X2",
               "selection": "Newcastle ou nul",
-              "probability": 0.5684,
-              "fair_odds": 1.76
+              "probability": 0.5292,
+              "fair_odds": 1.89
             }
           ]
         },
@@ -1300,51 +1300,51 @@
           "league_name": "Premier League",
           "kickoff": "2027-01-03T16:30:00Z",
           "xg": [
-            1.78,
-            0.84
+            1.61,
+            0.8
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Man City ou nul",
-            "probability": 0.8266,
-            "fair_odds": 1.21
+            "probability": 0.8159,
+            "fair_odds": 1.23
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Man City ou nul",
-              "probability": 0.8266,
-              "fair_odds": 1.21
+              "probability": 0.8159,
+              "fair_odds": 1.23
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7965,
-              "fair_odds": 1.26
+              "probability": 0.7827,
+              "fair_odds": 1.28
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7408,
-              "fair_odds": 1.35
+              "probability": 0.6985,
+              "fair_odds": 1.43
             },
             {
               "market": "1",
               "selection": "Victoire Man City",
-              "probability": 0.6231,
-              "fair_odds": 1.6
-            },
-            {
-              "market": "BTTS Non",
-              "selection": "Au moins un clean sheet",
-              "probability": 0.5237,
-              "fair_odds": 1.91
+              "probability": 0.5986,
+              "fair_odds": 1.67
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5145,
-              "fair_odds": 1.94
+              "probability": 0.5689,
+              "fair_odds": 1.76
+            },
+            {
+              "market": "BTTS Non",
+              "selection": "Au moins un clean sheet",
+              "probability": 0.5547,
+              "fair_odds": 1.8
             }
           ]
         },
@@ -1355,51 +1355,51 @@
           "league_name": "La Liga",
           "kickoff": "2027-01-03T13:00:00Z",
           "xg": [
-            1.89,
-            1.21
+            1.88,
+            1.22
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8205,
+            "probability": 0.8207,
             "fair_odds": 1.22
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8205,
+              "probability": 0.8207,
               "fair_odds": 1.22
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7829,
+              "probability": 0.7816,
               "fair_odds": 1.28
             },
             {
               "market": "1X",
               "selection": "Villarreal ou nul",
-              "probability": 0.7508,
+              "probability": 0.7495,
               "fair_odds": 1.33
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.6016,
+              "probability": 0.6028,
               "fair_odds": 1.66
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.5994,
+              "probability": 0.5985,
               "fair_odds": 1.67
             },
             {
               "market": "1",
               "selection": "Victoire Villarreal",
-              "probability": 0.5337,
-              "fair_odds": 1.87
+              "probability": 0.5311,
+              "fair_odds": 1.88
             }
           ]
         },
@@ -1410,51 +1410,51 @@
           "league_name": "La Liga",
           "kickoff": "2027-01-03T15:15:00Z",
           "xg": [
-            2.38,
-            0.27
+            2.37,
+            0.28
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Real Madrid ou nul",
-            "probability": 0.937,
+            "probability": 0.9369,
             "fair_odds": 1.07
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Real Madrid ou nul",
-              "probability": 0.937,
+              "probability": 0.9369,
               "fair_odds": 1.07
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8668,
-              "fair_odds": 1.15
+              "probability": 0.8657,
+              "fair_odds": 1.16
             },
             {
               "market": "1",
               "selection": "Victoire Real Madrid",
-              "probability": 0.8039,
-              "fair_odds": 1.24
+              "probability": 0.8026,
+              "fair_odds": 1.25
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.7804,
+              "probability": 0.7792,
               "fair_odds": 1.28
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7448,
-              "fair_odds": 1.34
+              "probability": 0.7434,
+              "fair_odds": 1.35
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5054,
-              "fair_odds": 1.98
+              "probability": 0.5078,
+              "fair_odds": 1.97
             }
           ]
         },
@@ -1466,49 +1466,49 @@
           "kickoff": "2027-01-03T17:30:00Z",
           "xg": [
             1.1,
-            1.65
+            1.66
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.7664,
+            "probability": 0.7677,
             "fair_odds": 1.3
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7664,
+              "probability": 0.7677,
               "fair_odds": 1.3
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7316,
+              "probability": 0.731,
               "fair_odds": 1.37
             },
             {
               "market": "X2",
               "selection": "Elche ou nul",
-              "probability": 0.7037,
+              "probability": 0.7056,
               "fair_odds": 1.42
             },
             {
               "market": "1X",
               "selection": "Malaga ou nul",
-              "probability": 0.5647,
+              "probability": 0.5634,
               "fair_odds": 1.77
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5456,
+              "probability": 0.546,
               "fair_odds": 1.83
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.5195,
+              "probability": 0.5202,
               "fair_odds": 1.92
             }
           ]
@@ -1520,51 +1520,51 @@
           "league_name": "Serie A",
           "kickoff": "2027-01-03T11:30:00Z",
           "xg": [
-            4.09,
+            4.08,
             1.25
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.9698,
+            "probability": 0.9701,
             "fair_odds": 1.03
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.9698,
+              "probability": 0.9701,
               "fair_odds": 1.03
             },
             {
               "market": "1X",
               "selection": "Inter ou nul",
-              "probability": 0.9016,
+              "probability": 0.9012,
               "fair_odds": 1.11
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.8982,
+              "probability": 0.8985,
               "fair_odds": 1.11
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.886,
+              "probability": 0.8855,
               "fair_odds": 1.13
             },
             {
               "market": "1",
               "selection": "Victoire Inter",
-              "probability": 0.7875,
+              "probability": 0.7867,
               "fair_odds": 1.27
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.7015,
-              "fair_odds": 1.43
+              "probability": 0.7035,
+              "fair_odds": 1.42
             }
           ]
         },
@@ -1576,50 +1576,50 @@
           "kickoff": "2027-01-03T14:00:00Z",
           "xg": [
             1.33,
-            1.91
+            1.92
           ],
           "best_pick": {
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8387,
+            "probability": 0.8397,
             "fair_odds": 1.19
           },
           "top_markets": [
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.8387,
+              "probability": 0.8397,
               "fair_odds": 1.19
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7546,
+              "probability": 0.7541,
               "fair_odds": 1.33
             },
             {
               "market": "X2",
               "selection": "Atalanta ou nul",
-              "probability": 0.7115,
-              "fair_odds": 1.41
+              "probability": 0.713,
+              "fair_odds": 1.4
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.6313,
+              "probability": 0.6318,
               "fair_odds": 1.58
             },
             {
               "market": "+2.5",
               "selection": "3 buts ou plus",
-              "probability": 0.6285,
+              "probability": 0.629,
               "fair_odds": 1.59
             },
             {
               "market": "1X",
               "selection": "Udinese ou nul",
-              "probability": 0.5339,
-              "fair_odds": 1.87
+              "probability": 0.5329,
+              "fair_odds": 1.88
             }
           ]
         },
@@ -1630,7 +1630,7 @@
           "league_name": "Serie A",
           "kickoff": "2027-01-03T14:00:00Z",
           "xg": [
-            2.15,
+            2.14,
             0.44
           ],
           "best_pick": {
@@ -1649,32 +1649,32 @@
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8397,
+              "probability": 0.8386,
               "fair_odds": 1.19
             },
             {
               "market": "1",
               "selection": "Victoire Como",
-              "probability": 0.7469,
+              "probability": 0.7458,
               "fair_odds": 1.34
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7344,
+              "probability": 0.7335,
               "fair_odds": 1.36
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.6817,
+              "probability": 0.6813,
               "fair_odds": 1.47
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5205,
-              "fair_odds": 1.92
+              "probability": 0.5224,
+              "fair_odds": 1.91
             }
           ]
         },
@@ -1691,45 +1691,45 @@
           "best_pick": {
             "market": "X2",
             "selection": "Napoli ou nul",
-            "probability": 0.7884,
+            "probability": 0.79,
             "fair_odds": 1.27
           },
           "top_markets": [
             {
               "market": "X2",
               "selection": "Napoli ou nul",
-              "probability": 0.7884,
+              "probability": 0.79,
               "fair_odds": 1.27
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7302,
+              "probability": 0.7296,
               "fair_odds": 1.37
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.7128,
+              "probability": 0.7132,
               "fair_odds": 1.4
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.6758,
+              "probability": 0.6767,
               "fair_odds": 1.48
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.5621,
+              "probability": 0.5624,
               "fair_odds": 1.78
             },
             {
               "market": "2",
               "selection": "Victoire Napoli",
-              "probability": 0.5186,
-              "fair_odds": 1.93
+              "probability": 0.5196,
+              "fair_odds": 1.92
             }
           ]
         },
@@ -1746,44 +1746,44 @@
           "best_pick": {
             "market": "12",
             "selection": "Pas de nul",
-            "probability": 0.7096,
+            "probability": 0.7086,
             "fair_odds": 1.41
           },
           "top_markets": [
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7096,
+              "probability": 0.7086,
               "fair_odds": 1.41
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6825,
-              "fair_odds": 1.47
+              "probability": 0.6835,
+              "fair_odds": 1.46
             },
             {
               "market": "X2",
               "selection": "Juventus ou nul",
-              "probability": 0.6477,
+              "probability": 0.65,
               "fair_odds": 1.54
             },
             {
               "market": "1X",
               "selection": "Bologna ou nul",
-              "probability": 0.6427,
+              "probability": 0.6414,
               "fair_odds": 1.56
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5878,
+              "probability": 0.5877,
               "fair_odds": 1.7
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5204,
+              "probability": 0.5195,
               "fair_odds": 1.92
             }
           ]
@@ -1796,49 +1796,49 @@
           "kickoff": "2027-01-03T14:00:00Z",
           "xg": [
             1.13,
-            1.38
+            1.39
           ],
           "best_pick": {
             "market": "12",
             "selection": "Pas de nul",
-            "probability": 0.724,
+            "probability": 0.7233,
             "fair_odds": 1.38
           },
           "top_markets": [
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.724,
+              "probability": 0.7233,
               "fair_odds": 1.38
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7209,
-              "fair_odds": 1.39
+              "probability": 0.7223,
+              "fair_odds": 1.38
             },
             {
               "market": "X2",
               "selection": "Lyon ou nul",
-              "probability": 0.6675,
-              "fair_odds": 1.5
+              "probability": 0.6695,
+              "fair_odds": 1.49
             },
             {
               "market": "1X",
               "selection": "Le Mans ou nul",
-              "probability": 0.6085,
-              "fair_odds": 1.64
+              "probability": 0.6072,
+              "fair_odds": 1.65
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5411,
+              "probability": 0.5403,
               "fair_odds": 1.85
             },
             {
               "market": "BTTS Oui",
               "selection": "Les deux marquent",
-              "probability": 0.5128,
+              "probability": 0.5139,
               "fair_odds": 1.95
             }
           ]
@@ -1850,50 +1850,50 @@
           "league_name": "Ligue 1",
           "kickoff": "2027-01-03T16:15:00Z",
           "xg": [
-            1.99,
+            1.98,
             0.66
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Paris FC ou nul",
-            "probability": 0.8492,
+            "probability": 0.849,
             "fair_odds": 1.18
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Paris FC ou nul",
-              "probability": 0.8492,
+              "probability": 0.849,
               "fair_odds": 1.18
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.8143,
+              "probability": 0.813,
               "fair_odds": 1.23
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.7461,
+              "probability": 0.7458,
               "fair_odds": 1.34
             },
             {
               "market": "1",
               "selection": "Victoire Paris FC",
-              "probability": 0.6635,
+              "probability": 0.662,
               "fair_odds": 1.51
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5777,
+              "probability": 0.5767,
               "fair_odds": 1.73
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5065,
+              "probability": 0.5078,
               "fair_odds": 1.97
             }
           ]
@@ -1905,77 +1905,77 @@
           "league_name": "Ligue 1",
           "kickoff": "2027-01-03T16:15:00Z",
           "xg": [
-            1.48,
+            1.47,
             0.91
           ],
           "best_pick": {
             "market": "1X",
             "selection": "Lille ou nul",
-            "probability": 0.7591,
+            "probability": 0.7589,
             "fair_odds": 1.32
           },
           "top_markets": [
             {
               "market": "1X",
               "selection": "Lille ou nul",
-              "probability": 0.7591,
+              "probability": 0.7589,
               "fair_odds": 1.32
             },
             {
               "market": "12",
               "selection": "Pas de nul",
-              "probability": 0.7512,
+              "probability": 0.7497,
               "fair_odds": 1.33
             },
             {
               "market": "+1.5",
               "selection": "2 buts ou plus",
-              "probability": 0.6964,
+              "probability": 0.6956,
               "fair_odds": 1.44
             },
             {
               "market": "-2.5",
               "selection": "Moins de 3 buts",
-              "probability": 0.5709,
+              "probability": 0.5729,
               "fair_odds": 1.75
             },
             {
               "market": "BTTS Non",
               "selection": "Au moins un clean sheet",
-              "probability": 0.5313,
+              "probability": 0.5315,
               "fair_odds": 1.88
             },
             {
               "market": "1",
               "selection": "Victoire Lille",
-              "probability": 0.5103,
-              "fair_odds": 1.96
+              "probability": 0.5086,
+              "fair_odds": 1.97
             }
           ]
         }
       ],
       "combo": {
         "available": true,
-        "joint_probability": 0.7153,
-        "fair_combined_odds": 1.39,
+        "joint_probability": 0.7252,
+        "fair_combined_odds": 1.38,
         "picks": [
           {
             "match": "Inter vs Sassuolo",
             "league_name": "Serie A",
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.9698,
+            "probability": 0.9701,
             "fair_odds": 1.03,
-            "xg": "4.09 – 1.25"
+            "xg": "4.08 – 1.25"
           },
           {
             "match": "Real Madrid vs Getafe",
             "league_name": "La Liga",
             "market": "1X",
             "selection": "Real Madrid ou nul",
-            "probability": 0.937,
+            "probability": 0.9369,
             "fair_odds": 1.07,
-            "xg": "2.38 – 0.27"
+            "xg": "2.37 – 0.28"
           },
           {
             "match": "Como vs Lecce",
@@ -1984,16 +1984,16 @@
             "selection": "Como ou nul",
             "probability": 0.9072,
             "fair_odds": 1.1,
-            "xg": "2.15 – 0.44"
+            "xg": "2.14 – 0.44"
           },
           {
             "match": "Chelsea vs Newcastle",
             "league_name": "Premier League",
             "market": "+1.5",
             "selection": "2 buts ou plus",
-            "probability": 0.8676,
-            "fair_odds": 1.15,
-            "xg": "1.86 – 1.63"
+            "probability": 0.8796,
+            "fair_odds": 1.14,
+            "xg": "2.03 – 1.58"
           }
         ]
       }
