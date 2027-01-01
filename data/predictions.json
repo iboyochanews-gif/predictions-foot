@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T23:15:17Z",
-    "next_update_at": "2027-01-01T05:14:19Z",
+    "generated_at": "2027-01-01T05:47:43Z",
+    "next_update_at": "2027-01-01T11:46:46Z",
     "training": {
       "n_matches": 4268,
       "date_range": "2024-08-15 → 2026-12-30",
@@ -19,7 +19,7 @@
   "days": [
     {
       "date": "2027-01-01",
-      "is_today": false,
+      "is_today": true,
       "fixtures_count": 1,
       "fixtures": [
         {
@@ -1996,6 +1996,72 @@
             "xg": "2.03 – 1.58"
           }
         ]
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "is_today": false,
+      "fixtures_count": 1,
+      "fixtures": [
+        {
+          "home": "Betis",
+          "away": "Alaves",
+          "league": "SP1",
+          "league_name": "La Liga",
+          "kickoff": "2027-01-04T20:00:00Z",
+          "xg": [
+            1.84,
+            1.37
+          ],
+          "best_pick": {
+            "market": "+1.5",
+            "selection": "2 buts ou plus",
+            "probability": 0.835,
+            "fair_odds": 1.2
+          },
+          "top_markets": [
+            {
+              "market": "+1.5",
+              "selection": "2 buts ou plus",
+              "probability": 0.835,
+              "fair_odds": 1.2
+            },
+            {
+              "market": "12",
+              "selection": "Pas de nul",
+              "probability": 0.773,
+              "fair_odds": 1.29
+            },
+            {
+              "market": "1X",
+              "selection": "Betis ou nul",
+              "probability": 0.7177,
+              "fair_odds": 1.39
+            },
+            {
+              "market": "BTTS Oui",
+              "selection": "Les deux marquent",
+              "probability": 0.6322,
+              "fair_odds": 1.58
+            },
+            {
+              "market": "+2.5",
+              "selection": "3 buts ou plus",
+              "probability": 0.6213,
+              "fair_odds": 1.61
+            },
+            {
+              "market": "X2",
+              "selection": "Alaves ou nul",
+              "probability": 0.5092,
+              "fair_odds": 1.96
+            }
+          ]
+        }
+      ],
+      "combo": {
+        "available": false,
+        "reason": "Pas assez de sélections au-dessus de 65% de confiance (1 disponibles, 4 requises)."
       }
     }
   ]
